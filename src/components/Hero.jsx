@@ -4,7 +4,7 @@ import profilePhoto from '../assets/images/profile.png';
 
 const Hero = () => {
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center pt-16 bg-light dark:bg-dark transition-colors duration-300">
+    <section id="hero" className="min-h-screen flex items-center justify-center pt-14 md:pt-16 bg-light dark:bg-dark transition-colors duration-300 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center">
         <div className="md:w-1/2 text-center md:text-left mt-8 md:mt-0">
           <motion.h2 
